@@ -10,3 +10,5 @@ Fine-tuned `google/vit-base-patch16-224` on the Kaggle Paddy Disease Classificat
 ## Checkpoint
 - **Release:** [v1.0-vit-base](../../releases/tag/v1.0-vit-base) (`vit_paddy_best.pt`)
 - **SHA-256:** `a5c0c28f7bf6c4db2f7c3fd441a1cb5215bc6d0102c7c80251d87fe741c9713c`
+
+- **App repo:** [ShanmukhD/paddy-disease](https://github.com/ShanmukhD/paddy-disease)
